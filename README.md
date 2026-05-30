@@ -44,7 +44,7 @@ Currently leading AI-native transformation for a North American digital bank —
 
 ### Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=avishekdas&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=avishekdas&hide_border=true&date_format=j%20M%5B%20Y%5D)
 
 ---
 
