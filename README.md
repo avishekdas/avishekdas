@@ -15,8 +15,8 @@ Currently leading AI-native transformation for a North American digital bank —
 
 #### Banking
 
-- **Conversational banking agent.** Answers customers in English or Spanish and deflects 45% of tier-1 queries. Amazon Lex, Bedrock (Claude 3), RAG over OpenSearch and a custom MCP server.
-- **KYC document pipeline.** Uses RAG to process documents, which cut compliance review time by 65%.
+- **Conversational banking agent.** Answers customer questions in English or Spanish. Amazon Lex, Bedrock (Claude 3), RAG over OpenSearch and a custom MCP server. Proof of concept.
+- **KYC document pipeline.** Uses RAG to pull what compliance reviewers need out of customer documents.
 - **Check fraud.** Helps reviewers assess suspect checks and leaves the decision to them. Proof of concept.
 - **Card and payment disputes.** Start and track a customer's dispute from a web app. Proof of value.
 - **Production error analysis.** Agents trace an error to its likely root cause and suggest a fix. Proof of value.
