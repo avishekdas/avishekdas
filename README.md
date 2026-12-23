@@ -19,6 +19,29 @@ Currently leading AI-native transformation for a North American digital bank —
 
 ---
 
+### Recent projects
+
+- **Real estate operations platform.** Runs units, work orders and leasing for a 204-unit apartment community from one ontology. AI agents can only read or change what the ontology allows. Python, AWS, React and Swift. In progress.
+- **Personal AI agent.** Runs on AWS, watches email and calendar in the background, and asks me on Telegram before it sends anything.
+- **YouTube automation.** Give it a topic and it makes a narrated video on my Mac, stopping three times for my approval. The proof of concept works and uses only free tools.
+- **Real estate underwriting model.** Llama 3.1 8B fine-tuned on multifamily deal data to help analysts underwrite.
+- **[Self-evolving dev tools](https://github.com/avishekdas/self-evolving-dev-tools).** A coding agent, a PR review assistant that can modify itself, and a desktop whose apps are generated on demand. Based on a Steve Sanderson talk.
+- **[Tasklane](https://github.com/avishekdas/sundaydotcom).** A self-hosted take on monday.com, serverless on AWS. In progress.
+- **[Podcast voice comparison](https://github.com/avishekdas/podcast-creator-agent).** Runs one script through several local text-to-speech engines so I can pick by ear.
+- **[RAG chatbot](https://github.com/avishekdas/rag-sample).** Answers questions from your documents, with citations.
+- **CardCue (mentor).** A college AWS Club project that picks the best rewards card for each purchase. It's a simulation, so no real money moves.
+
+### Recent banking work
+
+- **Card and payment disputes.** Proof of value that lets a customer's dispute be started and tracked from a web app connected to a disputes platform.
+- **Direct deposit switching.** Demo that lets customers move their direct deposit to the bank from inside its own app.
+- **Check fraud.** Proof of concept that helps reviewers assess suspect checks. It recommends, and a person decides.
+- **Production error analysis.** Agents trace an error to its likely root cause and suggest fixes, but never act on their own.
+- **Core banking data pipeline.** Loads nightly core banking files into an operational data store.
+- **AI-assisted delivery.** A shared Claude Code setup that takes a team from requirements to validated code, with human approval at each gate.
+
+---
+
 ### Stack
 
 **AI / LLM**&ensp;
