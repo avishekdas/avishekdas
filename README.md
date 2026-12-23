@@ -13,32 +13,33 @@ Currently leading AI-native transformation for a North American digital bank —
 
 ### What I've been building
 
-- **Conversational banking agent** — Amazon Lex + Bedrock (Claude 3) + RAG over OpenSearch + custom MCP server; auto-detects Spanish/English, deflects 45% of tier-1 queries
-- **LLM-powered KYC pipeline** — RAG-based document processing cutting compliance review time 65%
-- **Voice agent prototype** — LiveKit · Deepgram STT · AWS Bedrock · Cartesia TTS benchmarked for production readiness
+#### Banking
 
----
+- **Conversational banking agent.** Answers customers in English or Spanish and deflects 45% of tier-1 queries. Amazon Lex, Bedrock (Claude 3), RAG over OpenSearch and a custom MCP server.
+- **KYC document pipeline.** Uses RAG to process documents, which cut compliance review time by 65%.
+- **Check fraud.** Helps reviewers assess suspect checks and leaves the decision to them. Proof of concept.
+- **Card and payment disputes.** Start and track a customer's dispute from a web app. Proof of value.
+- **Production error analysis.** Agents trace an error to its likely root cause and suggest a fix. Proof of value.
+- **Direct deposit switching.** Customers move their direct deposit without leaving the bank's app. Demo.
+- **Core banking data pipeline.** Loads nightly core banking files into an operational data store. In progress.
+- **AI-assisted delivery.** A shared Claude Code setup that takes a team from requirements to validated code, with sign-off at each gate. In progress.
 
-### Recent projects
+#### Products and platforms
 
-- **Real estate operations platform.** Runs units, work orders and leasing for a 204-unit apartment community from one ontology. AI agents can only read or change what the ontology allows. Python, AWS, React and Swift. In progress.
-- **Personal AI agent.** Runs on AWS, watches email and calendar in the background, and asks me on Telegram before it sends anything.
-- **YouTube automation.** Give it a topic and it makes a narrated video on my Mac, stopping three times for my approval. The proof of concept works and uses only free tools.
-- **Real estate underwriting model.** Llama 3.1 8B fine-tuned on multifamily deal data to help analysts underwrite.
-- **[Self-evolving dev tools](https://github.com/avishekdas/self-evolving-dev-tools).** A coding agent, a PR review assistant that can modify itself, and a desktop whose apps are generated on demand. Based on a Steve Sanderson talk.
-- **[Tasklane](https://github.com/avishekdas/sundaydotcom).** A self-hosted take on monday.com, serverless on AWS. In progress.
+- **Real estate operations platform.** Units, work orders and leasing for a 204-unit apartment community, built on one ontology that limits what AI agents can read or change. Python, React, Swift and AWS. Not live yet.
+- **Personal AI agent.** Watches my email and calendar, and asks me on Telegram before it sends anything. TypeScript and AWS CDK.
+- **Real estate underwriting model.** Llama 3.1 8B fine-tuned with QLoRA on multifamily deal data.
+- **[Tasklane](https://github.com/avishekdas/sundaydotcom).** A self-hosted take on monday.com. Python, React and AWS CDK. In progress.
+
+#### Smaller builds
+
+- **YouTube automation.** Turns a topic into a narrated video, using only free tools. Working proof of concept in Python.
+- **Voice agent prototype.** Built with LiveKit, Deepgram, Bedrock and Cartesia.
+- **[Self-evolving dev tools](https://github.com/avishekdas/self-evolving-dev-tools).** A coding agent, a PR reviewer that can modify itself, and a desktop that generates apps on demand. Based on a Steve Sanderson talk.
 - **[Podcast voice comparison](https://github.com/avishekdas/podcast-creator-agent).** Runs one script through several local text-to-speech engines so I can pick by ear.
 - **[RAG chatbot](https://github.com/avishekdas/rag-sample).** Answers questions from your documents, with citations.
-- **CardCue (mentor).** A college AWS Club project that picks the best rewards card for each purchase. It's a simulation, so no real money moves.
 
-### Recent banking work
-
-- **Card and payment disputes.** Proof of value that lets a customer's dispute be started and tracked from a web app connected to a disputes platform.
-- **Direct deposit switching.** Demo that lets customers move their direct deposit to the bank from inside its own app.
-- **Check fraud.** Proof of concept that helps reviewers assess suspect checks. It recommends, and a person decides.
-- **Production error analysis.** Agents trace an error to its likely root cause and suggest fixes, but never act on their own.
-- **Core banking data pipeline.** Loads nightly core banking files into an operational data store.
-- **AI-assisted delivery.** A shared Claude Code setup that takes a team from requirements to validated code, with human approval at each gate.
+I also mentor **CardCue**, a college AWS Club project that simulates picking the best rewards card for each purchase.
 
 ---
 
