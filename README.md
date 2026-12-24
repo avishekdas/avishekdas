@@ -1,7 +1,7 @@
 # Avishek Das
 
 **Enterprise Architect · Associate Director @ [Cognizant](https://www.cognizant.com)**  
-Belle Mead, NJ &nbsp;·&nbsp; [linkedin.com/in/avishekdas](https://linkedin.com/in/avishekdas)
+Belle Mead, NJ &nbsp;·&nbsp; [linkedin.com/in/avishekdas](https://linkedin.com/in/avishekdas) &nbsp;·&nbsp; [Portfolio](https://avishekdas.github.io/avishekdas-portfolio/)
 
 ---
 
