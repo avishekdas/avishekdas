@@ -5,9 +5,9 @@ Belle Mead, NJ &nbsp;·&nbsp; [linkedin.com/in/avishekdas](https://linkedin.com/
 
 ---
 
-Currently leading AI-native transformation for a North American digital bank — shipping RAG pipelines, LLM agents, and RPA automation to production on AWS with a 90-person team.
+I lead architecture and delivery for a serverless digital bank on AWS, with a team of 90. On the AI side, KYC document review and loan automation are in production, and I lead proofs of concept in other areas of banking.
 
-21 years across banking, fintech, edtech, and telecom.
+22 years in enterprise technology, across banking, fintech, edtech and telecom.
 
 ---
 
@@ -15,8 +15,9 @@ Currently leading AI-native transformation for a North American digital bank —
 
 #### Banking
 
-- **Conversational banking agent.** Answers customer questions in English or Spanish. Amazon Lex, Bedrock (Claude 3), RAG over OpenSearch and a custom MCP server. Proof of concept.
-- **KYC document pipeline.** Uses RAG to pull what compliance reviewers need out of customer documents.
+- **Conversational banking agent.** Answers customer questions in two languages. Amazon Lex, Bedrock (Claude 3), RAG over OpenSearch and a custom MCP server. Proof of concept.
+- **KYC document pipeline.** Uses RAG to pull what compliance reviewers need out of customer documents. In production.
+- **Loan processing automation.** Automates steps in loan processing and compliance checks, using n8n and RPA. In production.
 - **Check fraud.** Helps reviewers assess suspect checks and leaves the decision to them. Proof of concept.
 - **Card and payment disputes.** Start and track a customer's dispute from a web app. Proof of value.
 - **Production error analysis.** Agents trace an error to its likely root cause and suggest a fix. Proof of value.
